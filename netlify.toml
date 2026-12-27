@@ -4,6 +4,489 @@
   functions = "netlify/functions"
   publish = "dist"
 
+# Domain doors (Rizq, 27 Dec 2026, Islam approved): every page of uaedive.com and each extra domain
+# 301s to its matching page on divecampus.com, tagged per domain. The netlify.app address is not affected.
+# These rules must stay ABOVE the SPA fallback below.
+[[redirects]]
+  from = "https://uaedive.com/"
+  to = "https://divecampus.com/products/try-scuba-diving-dubai?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://uaedive.com/try-dive"
+  to = "https://divecampus.com/products/try-scuba-diving-dubai?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://uaedive.com/try-scuba-diving-dubai"
+  to = "https://divecampus.com/products/try-scuba-diving-dubai?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://uaedive.com/padi-open-water"
+  to = "https://divecampus.com/products/padi-open-water-diver-course?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://uaedive.com/padi-scuba-diver"
+  to = "https://divecampus.com/products/padi-scuba-diver-course-fastest-way-to-get-the-padi-license?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://uaedive.com/advanced-open-water"
+  to = "https://divecampus.com/products/padi-advanced-open-water-diver-course-dubai?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://uaedive.com/padi-rescue-diver"
+  to = "https://divecampus.com/products/padi-rescue-diver-efr-course?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://uaedive.com/padi-divemaster"
+  to = "https://divecampus.com/products/padi-divemaster-course?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://uaedive.com/specialty-courses"
+  to = "https://divecampus.com/collections/padi-scuba-diving-speciality-courses?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://uaedive.com/scuba-diving-dubai"
+  to = "https://divecampus.com/collections/courses-trips?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://uaedive.com/padi-course-dubai"
+  to = "https://divecampus.com/collections/beginner-courses?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://uaedive.com/palm-jumeirah-diving"
+  to = "https://divecampus.com/collections/try-diving?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://uaedive.com/fujairah-scuba-diving"
+  to = "https://divecampus.com/products/fun-dive-east-coast-for-certified-divers?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://uaedive.com/about"
+  to = "https://divecampus.com/pages/about-divecampus?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://uaedive.com/*"
+  to = "https://divecampus.com/products/try-scuba-diving-dubai?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://uaedive.com/"
+  to = "https://divecampus.com/products/try-scuba-diving-dubai?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://uaedive.com/try-dive"
+  to = "https://divecampus.com/products/try-scuba-diving-dubai?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://uaedive.com/try-scuba-diving-dubai"
+  to = "https://divecampus.com/products/try-scuba-diving-dubai?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://uaedive.com/padi-open-water"
+  to = "https://divecampus.com/products/padi-open-water-diver-course?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://uaedive.com/padi-scuba-diver"
+  to = "https://divecampus.com/products/padi-scuba-diver-course-fastest-way-to-get-the-padi-license?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://uaedive.com/advanced-open-water"
+  to = "https://divecampus.com/products/padi-advanced-open-water-diver-course-dubai?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://uaedive.com/padi-rescue-diver"
+  to = "https://divecampus.com/products/padi-rescue-diver-efr-course?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://uaedive.com/padi-divemaster"
+  to = "https://divecampus.com/products/padi-divemaster-course?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://uaedive.com/specialty-courses"
+  to = "https://divecampus.com/collections/padi-scuba-diving-speciality-courses?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://uaedive.com/scuba-diving-dubai"
+  to = "https://divecampus.com/collections/courses-trips?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://uaedive.com/padi-course-dubai"
+  to = "https://divecampus.com/collections/beginner-courses?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://uaedive.com/palm-jumeirah-diving"
+  to = "https://divecampus.com/collections/try-diving?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://uaedive.com/fujairah-scuba-diving"
+  to = "https://divecampus.com/products/fun-dive-east-coast-for-certified-divers?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://uaedive.com/about"
+  to = "https://divecampus.com/pages/about-divecampus?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://uaedive.com/*"
+  to = "https://divecampus.com/products/try-scuba-diving-dubai?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.uaedive.com/"
+  to = "https://divecampus.com/products/try-scuba-diving-dubai?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.uaedive.com/try-dive"
+  to = "https://divecampus.com/products/try-scuba-diving-dubai?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.uaedive.com/try-scuba-diving-dubai"
+  to = "https://divecampus.com/products/try-scuba-diving-dubai?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.uaedive.com/padi-open-water"
+  to = "https://divecampus.com/products/padi-open-water-diver-course?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.uaedive.com/padi-scuba-diver"
+  to = "https://divecampus.com/products/padi-scuba-diver-course-fastest-way-to-get-the-padi-license?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.uaedive.com/advanced-open-water"
+  to = "https://divecampus.com/products/padi-advanced-open-water-diver-course-dubai?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.uaedive.com/padi-rescue-diver"
+  to = "https://divecampus.com/products/padi-rescue-diver-efr-course?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.uaedive.com/padi-divemaster"
+  to = "https://divecampus.com/products/padi-divemaster-course?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.uaedive.com/specialty-courses"
+  to = "https://divecampus.com/collections/padi-scuba-diving-speciality-courses?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.uaedive.com/scuba-diving-dubai"
+  to = "https://divecampus.com/collections/courses-trips?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.uaedive.com/padi-course-dubai"
+  to = "https://divecampus.com/collections/beginner-courses?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.uaedive.com/palm-jumeirah-diving"
+  to = "https://divecampus.com/collections/try-diving?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.uaedive.com/fujairah-scuba-diving"
+  to = "https://divecampus.com/products/fun-dive-east-coast-for-certified-divers?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.uaedive.com/about"
+  to = "https://divecampus.com/pages/about-divecampus?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.uaedive.com/*"
+  to = "https://divecampus.com/products/try-scuba-diving-dubai?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.uaedive.com/"
+  to = "https://divecampus.com/products/try-scuba-diving-dubai?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.uaedive.com/try-dive"
+  to = "https://divecampus.com/products/try-scuba-diving-dubai?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.uaedive.com/try-scuba-diving-dubai"
+  to = "https://divecampus.com/products/try-scuba-diving-dubai?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.uaedive.com/padi-open-water"
+  to = "https://divecampus.com/products/padi-open-water-diver-course?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.uaedive.com/padi-scuba-diver"
+  to = "https://divecampus.com/products/padi-scuba-diver-course-fastest-way-to-get-the-padi-license?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.uaedive.com/advanced-open-water"
+  to = "https://divecampus.com/products/padi-advanced-open-water-diver-course-dubai?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.uaedive.com/padi-rescue-diver"
+  to = "https://divecampus.com/products/padi-rescue-diver-efr-course?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.uaedive.com/padi-divemaster"
+  to = "https://divecampus.com/products/padi-divemaster-course?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.uaedive.com/specialty-courses"
+  to = "https://divecampus.com/collections/padi-scuba-diving-speciality-courses?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.uaedive.com/scuba-diving-dubai"
+  to = "https://divecampus.com/collections/courses-trips?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.uaedive.com/padi-course-dubai"
+  to = "https://divecampus.com/collections/beginner-courses?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.uaedive.com/palm-jumeirah-diving"
+  to = "https://divecampus.com/collections/try-diving?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.uaedive.com/fujairah-scuba-diving"
+  to = "https://divecampus.com/products/fun-dive-east-coast-for-certified-divers?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.uaedive.com/about"
+  to = "https://divecampus.com/pages/about-divecampus?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.uaedive.com/*"
+  to = "https://divecampus.com/products/try-scuba-diving-dubai?utm_source=uaedive.com&utm_medium=domain_redirect&utm_campaign=uaedive_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://tecdiving.ae/*"
+  to = "https://divecampus.com/collections/technical-diving-courses?utm_source=tecdiving.ae&utm_medium=domain_redirect&utm_campaign=tecdiving_ae"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://tecdiving.ae/*"
+  to = "https://divecampus.com/collections/technical-diving-courses?utm_source=tecdiving.ae&utm_medium=domain_redirect&utm_campaign=tecdiving_ae"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.tecdiving.ae/*"
+  to = "https://divecampus.com/collections/technical-diving-courses?utm_source=tecdiving.ae&utm_medium=domain_redirect&utm_campaign=tecdiving_ae"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.tecdiving.ae/*"
+  to = "https://divecampus.com/collections/technical-diving-courses?utm_source=tecdiving.ae&utm_medium=domain_redirect&utm_campaign=tecdiving_ae"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://technicaldiving.ae/*"
+  to = "https://divecampus.com/collections/technical-diving-courses?utm_source=technicaldiving.ae&utm_medium=domain_redirect&utm_campaign=technicaldiving_ae"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://technicaldiving.ae/*"
+  to = "https://divecampus.com/collections/technical-diving-courses?utm_source=technicaldiving.ae&utm_medium=domain_redirect&utm_campaign=technicaldiving_ae"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.technicaldiving.ae/*"
+  to = "https://divecampus.com/collections/technical-diving-courses?utm_source=technicaldiving.ae&utm_medium=domain_redirect&utm_campaign=technicaldiving_ae"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.technicaldiving.ae/*"
+  to = "https://divecampus.com/collections/technical-diving-courses?utm_source=technicaldiving.ae&utm_medium=domain_redirect&utm_campaign=technicaldiving_ae"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://uaetecdiving.com/*"
+  to = "https://divecampus.com/collections/technical-diving-courses?utm_source=uaetecdiving.com&utm_medium=domain_redirect&utm_campaign=uaetecdiving_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://uaetecdiving.com/*"
+  to = "https://divecampus.com/collections/technical-diving-courses?utm_source=uaetecdiving.com&utm_medium=domain_redirect&utm_campaign=uaetecdiving_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.uaetecdiving.com/*"
+  to = "https://divecampus.com/collections/technical-diving-courses?utm_source=uaetecdiving.com&utm_medium=domain_redirect&utm_campaign=uaetecdiving_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.uaetecdiving.com/*"
+  to = "https://divecampus.com/collections/technical-diving-courses?utm_source=uaetecdiving.com&utm_medium=domain_redirect&utm_campaign=uaetecdiving_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://divecampus.ae/*"
+  to = "https://divecampus.com/?utm_source=divecampus.ae&utm_medium=domain_redirect&utm_campaign=divecampus_ae"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://divecampus.ae/*"
+  to = "https://divecampus.com/?utm_source=divecampus.ae&utm_medium=domain_redirect&utm_campaign=divecampus_ae"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.divecampus.ae/*"
+  to = "https://divecampus.com/?utm_source=divecampus.ae&utm_medium=domain_redirect&utm_campaign=divecampus_ae"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.divecampus.ae/*"
+  to = "https://divecampus.com/?utm_source=divecampus.ae&utm_medium=domain_redirect&utm_campaign=divecampus_ae"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://javasidemountemea.com/*"
+  to = "https://divecampus.com/products/java-sidemount-system?utm_source=javasidemountemea.com&utm_medium=domain_redirect&utm_campaign=javasidemountemea_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://javasidemountemea.com/*"
+  to = "https://divecampus.com/products/java-sidemount-system?utm_source=javasidemountemea.com&utm_medium=domain_redirect&utm_campaign=javasidemountemea_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.javasidemountemea.com/*"
+  to = "https://divecampus.com/products/java-sidemount-system?utm_source=javasidemountemea.com&utm_medium=domain_redirect&utm_campaign=javasidemountemea_com"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.javasidemountemea.com/*"
+  to = "https://divecampus.com/products/java-sidemount-system?utm_source=javasidemountemea.com&utm_medium=domain_redirect&utm_campaign=javasidemountemea_com"
+  status = 301
+  force = true
+
 # SPA fallback: client-side routes (e.g. /admin/dashboard/courses) must
 # resolve to index.html on direct loads / refreshes.
 [[redirects]]
